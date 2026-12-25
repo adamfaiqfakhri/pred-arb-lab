@@ -2,7 +2,7 @@
 
 [![pred-arb-lab showing a 97 cent trade losing money after fees](media/screenshot.jpg)](media/launch-video.mp4)
 
-[Watch the launch video](media/launch-video.mp4) (voice: elevenlabs.io)
+**[Open the live site](https://adamfaiqfakhri.github.io/pred-arb-lab/)** · [Watch the launch video](media/launch-video.mp4) (voice: elevenlabs.io)
 
 A read-only simulator that shows why a "97¢ for $1.00" prediction-market arbitrage usually loses money once you count fees, slippage and mismatched resolution rules.
 
