@@ -1,0 +1,42 @@
+{
+  "name": "pred-arb-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only educational simulator showing how fees, slippage and resolution rules erase prediction-market arbitrage.",
+  "license": "MIT",
+  "author": "Adam Faiq (https://github.com/adamfaiqfakhri)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamfaiqfakhri/pred-arb-lab.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "studio": "remotion studio remotion/index.ts",
+    "render": "remotion render remotion/index.ts PredArbLaunch out/pred-arb-lab-demo.mp4 --codec=h264 --crf=20 --color-space=bt709 --gl=angle"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/three": "^4.0.551",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "remotion": "^4.0.551",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

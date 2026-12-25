@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* static: charts read these as var(--color-*), which Tailwind would otherwise prune */
+@theme static {
+  --color-canvas: #0a0c10;
+  --color-panel: #10141b;
+  --color-raised: #151a23;
+  --color-line: #1f2630;
+  --color-ink: #e6e9ee;
+  --color-muted: #8e98a8;
+  --color-yes: #5b8def;
+  --color-no: #6f7f99;
+  --color-fee: #d29a3a;
+  --color-slip: #c8683f;
+  --color-loss: #e5534b;
+  --color-warn: #d9a441;
+  --color-profit: #3fb27f;
+  --font-sans: ui-sans-serif, "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-canvas font-sans text-sm text-ink;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-yes);
+    outline-offset: 2px;
+  }
+  input[type="range"] {
+    accent-color: var(--color-yes);
+  }
+}
+
+@layer components {
+  .panel {
+    @apply min-w-0 rounded border border-line bg-panel p-3;
+  }
+  .panel-title {
+    @apply text-sm font-semibold;
+  }
+  .num {
+    @apply font-mono tabular-nums;
+  }
+}

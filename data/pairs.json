@@ -1,0 +1,118 @@
+{
+  "label": "ILLUSTRATIVE DEMO SNAPSHOT",
+  "asOf": "2026-12",
+  "pairs": [
+    {
+      "id": "tech-6t-market-cap",
+      "title": "Will any company close above a $6T market cap by Jan 31, 2027?",
+      "category": "Tech",
+      "yes": {
+        "venue": "Kalshi",
+        "ask": 0.48,
+        "feeId": "kalshi-taker",
+        "rules": {
+          "oracle": "Official exchange closing price times shares outstanding.",
+          "cutoff": "2027-02-01T04:59:00Z",
+          "rounding": "Exactly $6T resolves NO."
+        }
+      },
+      "no": {
+        "venue": "Polymarket Intl",
+        "ask": 0.49,
+        "feeId": "polyintl-standard",
+        "rules": {
+          "oracle": "Token-holder vote on credible news reports.",
+          "cutoff": "2027-01-31T23:59:00Z",
+          "rounding": "Exactly $6T resolves NO."
+        }
+      },
+      "contracts": 100,
+      "days": 45,
+      "slippageBps": 10
+    },
+    {
+      "id": "weather-chicago-50f",
+      "title": "Will Chicago reach 50°F in January 2027?",
+      "category": "Weather",
+      "yes": {
+        "venue": "Polymarket Intl",
+        "ask": 0.44,
+        "feeId": "polyintl-low",
+        "rules": {
+          "oracle": "NWS climate report for O'Hare.",
+          "cutoff": "2027-02-01T05:59:00Z",
+          "rounding": "Read to 0.1°F, so 49.9 resolves NO."
+        }
+      },
+      "no": {
+        "venue": "Kalshi",
+        "ask": 0.55,
+        "feeId": "kalshi-taker",
+        "rules": {
+          "oracle": "NWS climate report for O'Hare.",
+          "cutoff": "2027-02-01T05:59:00Z",
+          "rounding": "Rounded to whole °F, so 49.5 resolves YES."
+        }
+      },
+      "contracts": 500,
+      "days": 45,
+      "slippageBps": 10
+    },
+    {
+      "id": "geo-nato-new-member",
+      "title": "Will a new country formally join NATO by June 30, 2027?",
+      "category": "Geopolitics",
+      "yes": {
+        "venue": "Kalshi",
+        "ask": 0.04,
+        "feeId": "kalshi-taker",
+        "rules": {
+          "oracle": "NATO press release confirming accession.",
+          "cutoff": "2027-07-01T03:59:00Z",
+          "rounding": "Signed but unratified resolves NO."
+        }
+      },
+      "no": {
+        "venue": "Polymarket Intl",
+        "ask": 0.94,
+        "feeId": "polyintl-geo",
+        "rules": {
+          "oracle": "NATO press release confirming accession.",
+          "cutoff": "2027-06-30T23:59:00Z",
+          "rounding": "Signed but unratified resolves NO."
+        }
+      },
+      "contracts": 200,
+      "days": 195,
+      "slippageBps": 10
+    },
+    {
+      "id": "econ-us-cpi-3pct",
+      "title": "Will US CPI inflation for January 2027 print above 3.0%?",
+      "category": "Economics",
+      "yes": {
+        "venue": "Kalshi",
+        "ask": 0.52,
+        "feeId": "kalshi-taker",
+        "rules": {
+          "oracle": "BLS CPI-U release, 12-month change.",
+          "cutoff": "2027-02-12T15:00:00Z",
+          "rounding": "One decimal as published; 3.0% resolves NO."
+        }
+      },
+      "no": {
+        "venue": "Polymarket US",
+        "ask": 0.45,
+        "feeId": "polyus-base",
+        "rules": {
+          "oracle": "BLS CPI-U release, 12-month change.",
+          "cutoff": "2027-02-12T15:00:00Z",
+          "rounding": "One decimal as published; 3.0% resolves NO."
+        }
+      },
+      "contracts": 250,
+      "days": 57,
+      "slippageBps": 10
+    }
+  ]
+}
